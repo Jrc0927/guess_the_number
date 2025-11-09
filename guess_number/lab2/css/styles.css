@@ -1,0 +1,128 @@
+/* Layout & background */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+
+
+body {
+  background: url("../img/thenumbersmason.png") center / cover no-repeat fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #0b0b0b;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  margin-top: auto;
+}
+
+/* Page headings */
+header {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 20px 30px;
+  margin-top: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+  text-align: center;
+  width: fit-content;
+  max-width: 90%;
+}
+
+
+h1 {
+  margin: 0 0 8px;
+}
+
+h2 {
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Main card */
+#main {
+  margin: 24px 16px 48px;
+  max-width: 560px;
+  width: calc(100% - 32px);
+  background: rgba(255, 255, 255, 0.92); /* solid-ish so text stays readable */
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+  padding: 18px 20px 22px;
+}
+
+/* HUD row */
+#hud {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+/* Controls */
+label {
+  margin-right: 8px;
+}
+
+#playerGuess {
+  width: 84px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 14px;
+  margin-left: 8px;
+  border: 1px solid #222;
+  border-radius: 10px;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.05s ease, box-shadow 0.15s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.18);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Feedback & guesses */
+#feedback {
+  margin: 14px 0 8px;
+  font-weight: 700;
+}
+
+#guesses {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+footer {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 14px 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+  text-align: center;
+  font-size: 15px;
+  color: #000;
+  width: fit-content;
+  margin: 30px auto 20px; /* center horizontally + add spacing */
+  margin-top: auto; /* keeps it at bottom */
+}
+
+
